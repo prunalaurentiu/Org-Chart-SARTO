@@ -1,0 +1,19 @@
+id	parentId	name	title	department	location	photo	boardVertex	boardAttach	businessLine	buOrder	email	phone	nodeType	layer	order
+1000		Matei Ladea	Actionar	Actionariat	Bucuresti		top-left								
+1001		Alex Dragan	Actionar	Actionariat	Bucuresti		top-right								
+1		Chief Executive Officer	Contract B2B		Bucuresti		bottom								
+2	1	Director Economic 	Angajat Full Time		Bucuresti				Administrative	1					
+3	1	Sr. Sales Consultant 	Angajat Full Time		Bucuresti				Productive	5					
+4	1	Marketing Manager	Contract B2B		Bucuresti				Productive	3					
+5	1	Director Productie (Croitor sef) 	Angajat Full Time		Bucuresti				Administrative	2					
+6	2	Specialist Operational	Angajat Full Time		Bucuresti				Administrative						
+8	1	Manager Tele-Sales	Contract B2B		Bucuresti				Productive	4					
+9	8	Tele Sales Agent 1	Angajat Full Time		Bucuresti				Productive						
+10	8	Tele Sales Agent 2	Angajat Full Time		Bucuresti				Productive						
+12	1	Sr. Sales Consulant 	Angajat Full Time		Bucuresti				Productive	6					
+13	1	Sr. Sales Consulant 	Contract B2B		Bucuresti				Productive	7					
+16	4	Marketing Specialist	Angajat Full Time		Bucuresti				Productive						
+17	5	Croitor 1	Angajat Full Time		Bucuresti				Administrative						
+18	5	Croitor 2	Angajat Full Time		Bucuresti				Administrative						
+19	5	Croitor 3	Angajat Full Time		Bucuresti				Administrative						
+20	5	Croitor 4	Angajat Full Time		Bucuresti				Administrative						
